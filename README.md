@@ -2,6 +2,11 @@
 
 A 12-hour digital clock built from logic gates and flip-flops in CircuitVerse, with a separate Arduino alarm clock.
 
+**Try it online**
+
+- [Logic circuit on CircuitVerse](https://circuitverse.org/users/314404/projects/dld-project-digital-clock-7c141b49-149c-4030-aa90-9b93980269f5)
+- [Arduino alarm clock on Wokwi](https://wokwi.com/projects/431505393163214849) (earlier version of the sketch)
+
 ## Overview
 
 This is a team project for CSC120 Digital Logic Design at Misr International University (MIU), Spring 2025.
@@ -94,6 +99,10 @@ images/                          Circuit screenshot and hardware photos
 The logic circuit runs in a browser. The Arduino clock runs on a real board, or in a browser with Wokwi.
 
 ### Logic circuit (steps not tested)
+
+Open the [project on CircuitVerse](https://circuitverse.org/users/314404/projects/dld-project-digital-clock-7c141b49-149c-4030-aa90-9b93980269f5) and launch the simulator.
+
+To use the file from this repository instead:
 
 1. Open the CircuitVerse simulator:
 
