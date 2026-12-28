@@ -155,10 +155,10 @@ The Arduino clock was built on real hardware, and the photos above show it displ
 
 ## Team
 
+- Mina Samaan (owner of this repository)
 - Mahmoud Sayed
 - Omar Mohamed Abass
 - Temothy Nader
-- Mina Samaan (owner of this repository)
 - Mina Michel
 
 We worked on all parts of the project together as a team.
