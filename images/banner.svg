@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" role="img" aria-labelledby="t d">
+<title id="t">Digital Clock</title>
+<desc id="d">Six 7-segment digits count from 11:59:55 through 12:00:00 to 00:00:04, above a timing diagram of the seconds counter.</desc>
+<style>
+text{font-family:ui-monospace,SFMono-Regular,Consolas,Menlo,monospace}
+.h{font-size:30px;font-weight:700;fill:#f4ecea}.s{font-size:19px;fill:#b09a98}
+.l{font-size:16px;fill:#b09a98}.n{font-size:17px;fill:#f4ecea}
+.on{fill:#ff4133}.off{fill:#2c1416}
+.tr{fill:none;stroke:#46c56a;stroke-width:2.5;stroke-linejoin:round}.carry{stroke:#ffb938}
+.grid{stroke:#33201f;stroke-width:1}
+.ph{animation:ph 10s linear infinite}@keyframes ph{to{transform:translateX(970px)}}
+.p0{animation:p0 10s step-end infinite}@keyframes p0{0%{fill:#2c1416}10%{fill:#2c1416}20%{fill:#2c1416}30%{fill:#2c1416}40%{fill:#2c1416}50%{fill:#2c1416}60%{fill:#ff4133}70%{fill:#ff4133}80%{fill:#ff4133}90%{fill:#ff4133}}.p1{animation:p1 10s step-end infinite}@keyframes p1{0%{fill:#2c1416}10%{fill:#2c1416}20%{fill:#2c1416}30%{fill:#2c1416}40%{fill:#2c1416}50%{fill:#ff4133}60%{fill:#ff4133}70%{fill:#ff4133}80%{fill:#ff4133}90%{fill:#ff4133}}.p2{animation:p2 10s step-end infinite}@keyframes p2{0%{fill:#2c1416}10%{fill:#2c1416}20%{fill:#2c1416}30%{fill:#2c1416}40%{fill:#2c1416}50%{fill:#ff4133}60%{fill:#2c1416}70%{fill:#2c1416}80%{fill:#2c1416}90%{fill:#2c1416}}.p3{animation:p3 10s step-end infinite}@keyframes p3{0%{fill:#ff4133}10%{fill:#ff4133}20%{fill:#ff4133}30%{fill:#ff4133}40%{fill:#ff4133}50%{fill:#2c1416}60%{fill:#ff4133}70%{fill:#ff4133}80%{fill:#ff4133}90%{fill:#ff4133}}.p4{animation:p4 10s step-end infinite}@keyframes p4{0%{fill:#ff4133}10%{fill:#ff4133}20%{fill:#ff4133}30%{fill:#ff4133}40%{fill:#ff4133}50%{fill:#2c1416}60%{fill:#2c1416}70%{fill:#2c1416}80%{fill:#2c1416}90%{fill:#2c1416}}.p5{animation:p5 10s step-end infinite}@keyframes p5{0%{fill:#ff4133}10%{fill:#ff4133}20%{fill:#ff4133}30%{fill:#ff4133}40%{fill:#ff4133}50%{fill:#ff4133}60%{fill:#2c1416}70%{fill:#ff4133}80%{fill:#ff4133}90%{fill:#2c1416}}.p6{animation:p6 10s step-end infinite}@keyframes p6{0%{fill:#ff4133}10%{fill:#ff4133}20%{fill:#2c1416}30%{fill:#ff4133}40%{fill:#ff4133}50%{fill:#2c1416}60%{fill:#2c1416}70%{fill:#ff4133}80%{fill:#ff4133}90%{fill:#ff4133}}.p7{animation:p7 10s step-end infinite}@keyframes p7{0%{fill:#ff4133}10%{fill:#ff4133}20%{fill:#2c1416}30%{fill:#ff4133}40%{fill:#ff4133}50%{fill:#ff4133}60%{fill:#2c1416}70%{fill:#ff4133}80%{fill:#ff4133}90%{fill:#2c1416}}.p8{animation:p8 10s step-end infinite}@keyframes p8{0%{fill:#ff4133}10%{fill:#ff4133}20%{fill:#2c1416}30%{fill:#ff4133}40%{fill:#ff4133}50%{fill:#ff4133}60%{fill:#2c1416}70%{fill:#2c1416}80%{fill:#2c1416}90%{fill:#ff4133}}.p9{animation:p9 10s step-end infinite}@keyframes p9{0%{fill:#2c1416}10%{fill:#2c1416}20%{fill:#ff4133}30%{fill:#ff4133}40%{fill:#ff4133}50%{fill:#ff4133}60%{fill:#ff4133}70%{fill:#ff4133}80%{fill:#ff4133}90%{fill:#ff4133}}.p10{animation:p10 10s step-end infinite}@keyframes p10{0%{fill:#2c1416}10%{fill:#ff4133}20%{fill:#2c1416}30%{fill:#ff4133}40%{fill:#2c1416}50%{fill:#ff4133}60%{fill:#2c1416}70%{fill:#ff4133}80%{fill:#2c1416}90%{fill:#2c1416}}.p11{animation:p11 10s step-end infinite}@keyframes p11{0%{fill:#ff4133}10%{fill:#ff4133}20%{fill:#ff4133}30%{fill:#ff4133}40%{fill:#ff4133}50%{fill:#ff4133}60%{fill:#ff4133}70%{fill:#2c1416}80%{fill:#ff4133}90%{fill:#ff4133}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect width="1200" height="610" rx="18" fill="#170d0e"/>
+<text class="h" x="60" y="66">Digital Clock</text>
+<text class="s" x="1140" y="64" text-anchor="end">19 J-K flip-flops, no microcontroller</text>
+<g transform="translate(209 118) skewX(-5)"><polygon class="off p0" points="2,0 9.5,-7.5 74.5,-7.5 82,0 74.5,7.5 9.5,7.5"/><polygon class="off" points="2,75 9.5,67.5 74.5,67.5 82,75 74.5,82.5 9.5,82.5"/><polygon class="off p0" points="2,150 9.5,142.5 74.5,142.5 82,150 74.5,157.5 9.5,157.5"/><polygon class="off p0" points="0,2 7.5,9.5 7.5,65.5 0,73 -7.5,65.5 -7.5,9.5"/><polygon class="on" points="84,2 91.5,9.5 91.5,65.5 84,73 76.5,65.5 76.5,9.5"/><polygon class="off p0" points="0,77 7.5,84.5 7.5,140.5 0,148 -7.5,140.5 -7.5,84.5"/><polygon class="on" points="84,77 91.5,84.5 91.5,140.5 84,148 76.5,140.5 76.5,84.5"/></g>
+<g transform="translate(331 118) skewX(-5)"><polygon class="off p1" points="2,0 9.5,-7.5 74.5,-7.5 82,0 74.5,7.5 9.5,7.5"/><polygon class="off p2" points="2,75 9.5,67.5 74.5,67.5 82,75 74.5,82.5 9.5,82.5"/><polygon class="off p1" points="2,150 9.5,142.5 74.5,142.5 82,150 74.5,157.5 9.5,157.5"/><polygon class="off p0" points="0,2 7.5,9.5 7.5,65.5 0,73 -7.5,65.5 -7.5,9.5"/><polygon class="on" points="84,2 91.5,9.5 91.5,65.5 84,73 76.5,65.5 76.5,9.5"/><polygon class="off p1" points="0,77 7.5,84.5 7.5,140.5 0,148 -7.5,140.5 -7.5,84.5"/><polygon class="on p3" points="84,77 91.5,84.5 91.5,140.5 84,148 76.5,140.5 76.5,84.5"/></g>
+<circle class="on" cx="455" cy="166" r="8"/><circle class="on" cx="450" cy="222" r="8"/>
+<g transform="translate(507 118) skewX(-5)"><polygon class="on" points="2,0 9.5,-7.5 74.5,-7.5 82,0 74.5,7.5 9.5,7.5"/><polygon class="on p4" points="2,75 9.5,67.5 74.5,67.5 82,75 74.5,82.5 9.5,82.5"/><polygon class="on" points="2,150 9.5,142.5 74.5,142.5 82,150 74.5,157.5 9.5,157.5"/><polygon class="on" points="0,2 7.5,9.5 7.5,65.5 0,73 -7.5,65.5 -7.5,9.5"/><polygon class="off p1" points="84,2 91.5,9.5 91.5,65.5 84,73 76.5,65.5 76.5,9.5"/><polygon class="off p1" points="0,77 7.5,84.5 7.5,140.5 0,148 -7.5,140.5 -7.5,84.5"/><polygon class="on" points="84,77 91.5,84.5 91.5,140.5 84,148 76.5,140.5 76.5,84.5"/></g>
+<g transform="translate(629 118) skewX(-5)"><polygon class="on" points="2,0 9.5,-7.5 74.5,-7.5 82,0 74.5,7.5 9.5,7.5"/><polygon class="on p4" points="2,75 9.5,67.5 74.5,67.5 82,75 74.5,82.5 9.5,82.5"/><polygon class="on" points="2,150 9.5,142.5 74.5,142.5 82,150 74.5,157.5 9.5,157.5"/><polygon class="on" points="0,2 7.5,9.5 7.5,65.5 0,73 -7.5,65.5 -7.5,9.5"/><polygon class="on" points="84,2 91.5,9.5 91.5,65.5 84,73 76.5,65.5 76.5,9.5"/><polygon class="off p1" points="0,77 7.5,84.5 7.5,140.5 0,148 -7.5,140.5 -7.5,84.5"/><polygon class="on" points="84,77 91.5,84.5 91.5,140.5 84,148 76.5,140.5 76.5,84.5"/></g>
+<circle class="on" cx="753" cy="166" r="8"/><circle class="on" cx="748" cy="222" r="8"/>
+<g transform="translate(805 118) skewX(-5)"><polygon class="on" points="2,0 9.5,-7.5 74.5,-7.5 82,0 74.5,7.5 9.5,7.5"/><polygon class="on p4" points="2,75 9.5,67.5 74.5,67.5 82,75 74.5,82.5 9.5,82.5"/><polygon class="on" points="2,150 9.5,142.5 74.5,142.5 82,150 74.5,157.5 9.5,157.5"/><polygon class="on" points="0,2 7.5,9.5 7.5,65.5 0,73 -7.5,65.5 -7.5,9.5"/><polygon class="off p1" points="84,2 91.5,9.5 91.5,65.5 84,73 76.5,65.5 76.5,9.5"/><polygon class="off p1" points="0,77 7.5,84.5 7.5,140.5 0,148 -7.5,140.5 -7.5,84.5"/><polygon class="on" points="84,77 91.5,84.5 91.5,140.5 84,148 76.5,140.5 76.5,84.5"/></g>
+<g transform="translate(927 118) skewX(-5)"><polygon class="on p5" points="2,0 9.5,-7.5 74.5,-7.5 82,0 74.5,7.5 9.5,7.5"/><polygon class="on p6" points="2,75 9.5,67.5 74.5,67.5 82,75 74.5,82.5 9.5,82.5"/><polygon class="on p7" points="2,150 9.5,142.5 74.5,142.5 82,150 74.5,157.5 9.5,157.5"/><polygon class="on p8" points="0,2 7.5,9.5 7.5,65.5 0,73 -7.5,65.5 -7.5,9.5"/><polygon class="off p9" points="84,2 91.5,9.5 91.5,65.5 84,73 76.5,65.5 76.5,9.5"/><polygon class="off p10" points="0,77 7.5,84.5 7.5,140.5 0,148 -7.5,140.5 -7.5,84.5"/><polygon class="on p11" points="84,77 91.5,84.5 91.5,140.5 84,148 76.5,140.5 76.5,84.5"/></g>
+<text class="n" x="218.5" y="358" text-anchor="middle">5</text>
+<text class="n" x="315.5" y="358" text-anchor="middle">6</text>
+<text class="n" x="412.5" y="358" text-anchor="middle">7</text>
+<text class="n" x="509.5" y="358" text-anchor="middle">8</text>
+<text class="n" x="606.5" y="358" text-anchor="middle">9</text>
+<text class="n" x="703.5" y="358" text-anchor="middle">0</text>
+<text class="n" x="800.5" y="358" text-anchor="middle">1</text>
+<text class="n" x="897.5" y="358" text-anchor="middle">2</text>
+<text class="n" x="994.5" y="358" text-anchor="middle">3</text>
+<text class="n" x="1091.5" y="358" text-anchor="middle">4</text>
+<path class="grid" d="M170 368V576"/>
+<path class="grid" d="M267 368V576"/>
+<path class="grid" d="M364 368V576"/>
+<path class="grid" d="M461 368V576"/>
+<path class="grid" d="M558 368V576"/>
+<path class="grid" d="M655 368V576"/>
+<path class="grid" d="M752 368V576"/>
+<path class="grid" d="M849 368V576"/>
+<path class="grid" d="M946 368V576"/>
+<path class="grid" d="M1043 368V576"/>
+<path class="grid" d="M1140 368V576"/>
+<text class="l" x="150" y="394" text-anchor="end">CLK</text><path class="tr" d="M170 398V378h48.5V398h48.5V378h48.5V398h48.5V378h48.5V398h48.5V378h48.5V398h48.5V378h48.5V398h48.5V378h48.5V398h48.5V378h48.5V398h48.5V378h48.5V398h48.5V378h48.5V398h48.5V378h48.5V398h48.5"/>
+<text class="l" x="150" y="428" text-anchor="end">A</text><path class="tr" d="M170 412h97V432h97V412h97V432h97V412h97V432h97V412h97V432h97V412h97V432h97"/>
+<text class="l" x="150" y="462" text-anchor="end">B</text><path class="tr" d="M170 466h97V446h97V446h97V466h97V466h97V466h97V466h97V446h97V446h97V466h97"/>
+<text class="l" x="150" y="496" text-anchor="end">C</text><path class="tr" d="M170 480h97V480h97V480h97V500h97V500h97V500h97V500h97V500h97V500h97V480h97"/>
+<text class="l" x="150" y="530" text-anchor="end">D</text><path class="tr" d="M170 534h97V534h97V534h97V514h97V514h97V534h97V534h97V534h97V534h97V534h97"/>
+<text class="l" x="150" y="564" text-anchor="end">CARRY</text><path class="tr carry" d="M170 548h97V548h97V548h97V548h97V568h97V548h97V548h97V548h97V548h97V548h97"/>
+<rect class="ph" x="169" y="368" width="3" height="208" fill="#ff4133"/>
+</svg>
